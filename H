@@ -1,2 +1,1 @@
-kiên
-3667
+hello("world")
